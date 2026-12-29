@@ -49,12 +49,6 @@
 
 </div>
 
-### What I'm Working On
-
-- Building a **Query-aware log compression** pipeline for CI/CD diagnostics (BM25 + semantic scoring + MMR)
-- Exploring **WebRTC transport module decoupling** — extracting & wrapping BWE modules as standalone CMake libraries
-- Developing an **OnCall AI Agent** with LangGraph + RAG + MCP tool integration
-
 ### GitHub Activity
 
 <div align="center">
