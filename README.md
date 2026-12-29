@@ -86,8 +86,3 @@
 <img src="https://komarev.com/ghpvc/?username=freeforhub&color=blueviolet&style=flat-square&label=Profile+Views" />
 
 </div>
-
-<!-- Footer -->
-<div align="center">
-  <i>Feel free to reach out — always open to interesting conversations and collaborations!</i>
-</div>
